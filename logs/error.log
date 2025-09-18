@@ -1,0 +1,86 @@
+2025-09-18T15:50:22.900Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:53:54.278Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:54:15.210Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:54:45.520Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:56:06.205Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:56:25.377Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:33.675Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:40.731Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:48.625Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:56:49.638Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:31.750Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:32.228Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:35.470Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:57:56.878Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:57.381Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:58:22.810Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:01:39.739Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:02:38.557Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:04:01.790Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:29:26.537Z | ERROR  | URL : /api/users/v1/login | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+ MongooseServerSelectionError: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+    at Model.$wrapCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/model.js:5007:32)
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4794:21
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at model.Query.exec (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4793:10)
+    at Query.then (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4876:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-09-18T16:30:03.468Z | ERROR  | URL : /api/users/v1/register | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+2025-09-18T16:31:05.790Z | ERROR  | URL : /api/users/v1/register | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+2025-09-18T16:32:49.164Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+    at Connection.openUri (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/connection.js:819:32)
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:377:10
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/Users/adityasingh/SplitApp/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1734:14)
+    at Object..js (node:internal/modules/cjs/loader:1899:10)

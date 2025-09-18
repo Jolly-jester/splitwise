@@ -1,0 +1,159 @@
+2025-09-18T15:50:21.337Z | INFO   | Server started in PORT | 3001
+2025-09-18T15:50:22.900Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:53:51.979Z | INFO   | Server started in PORT | 3001
+2025-09-18T15:53:54.278Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:54:13.859Z | INFO   | Server started in PORT | 3001
+2025-09-18T15:54:15.210Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:54:44.516Z | INFO   | Server started in PORT | 3001
+2025-09-18T15:54:45.520Z | ERROR  | DB Connection Fail | MongoServerError: bad auth : authentication failed
+    at Connection.onMessage (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:210:30)
+    at MessageStream.<anonymous> (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/connection.js:63:60)
+    at MessageStream.emit (node:events:507:28)
+    at processIncomingData (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:132:20)
+    at MessageStream._write (/Users/adityasingh/SplitApp/node_modules/mongodb/lib/cmap/message_stream.js:33:9)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at TLSSocket.ondata (node:internal/streams/readable:1008:24)
+    at TLSSocket.emit (node:events:507:28)
+2025-09-18T15:55:29.384Z | INFO   | Server started in PORT | 3001
+2025-09-18T15:55:31.065Z | INFO   | DB Connection Established
+2025-09-18T15:56:05.168Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"Aditya","lastName":"Singh","emailId":"adityasingh@gmail.com","password":"0987654321po","remember":true}
+2025-09-18T15:56:05.528Z | INFO   | API HIT : [POST] /api/users/v1/login | {"firstName":"Aditya","lastName":"Singh","emailId":"adityasingh@gmail.com","password":"0987654321po","remember":true}
+2025-09-18T15:56:06.099Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:06.205Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:56:06.209Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:56:11.342Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2025-09-18T15:56:24.536Z | INFO   | API HIT : [POST] /api/group/v1/add | {"groupName":"chadi buddi","groupDescription":"mere lie","groupCurrency":"USD","groupCategory":"Trip","groupMembers":["adityasingh@gmail.com"],"groupOwner":"adityasingh@gmail.com"}
+2025-09-18T15:56:25.057Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:25.213Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:25.377Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:29.981Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2025-09-18T15:56:30.530Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:56:33.391Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:33.514Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:33.675Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:35.420Z | INFO   | API HIT : [POST] /api/group/v1/settlement | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:37.547Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:40.446Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:40.577Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:56:40.731Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:56:48.474Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:48.625Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:56:48.633Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:56:48.907Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:56:48.909Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:48.911Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:48.911Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:48.914Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:56:49.036Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:56:49.638Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:31.589Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:31.750Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:31.757Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:32.081Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:32.082Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:32.082Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:32.083Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:32.084Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:32.225Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:32.228Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:35.188Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:57:35.352Z | INFO   | API HIT : [POST] /api/expense/v1/group | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:57:35.470Z | ERROR  | URL : /api/expense/v1/group | staus : 400 | message: No expense present for the group
+2025-09-18T15:57:39.155Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2025-09-18T15:57:39.288Z | INFO   | API HIT : [POST] /api/group/v1/view | {"id":"68cc2ba8f08fbc241ff19480"}
+2025-09-18T15:57:56.702Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:56.878Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:56.883Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:57.232Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:57.233Z | INFO   | API HIT : [POST] /api/expense/v1/user/monthlyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:57.236Z | INFO   | API HIT : [POST] /api/expense/v1/user/categoryExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:57.237Z | INFO   | API HIT : [POST] /api/expense/v1/user/recent | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:57:57.238Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2b95f08fbc241ff19479","emailId":"adityasingh@gmail.com","firstName":"Aditya","lastName":"Singh","accessToken":"eyJhbGciOiJIUzI1NiJ9.YWRpdHlhc2luZ2hAZ21haWwuY29t.Y6G5dA94DSpXNcsbTu7uwDOnIG_0LdAZnBl05JocZOY"}
+2025-09-18T15:57:57.381Z | ERROR  | URL : /api/expense/v1/user/recent | staus : 400 | message: No expense present for the user
+2025-09-18T15:57:57.385Z | INFO   | API HIT : [POST] /api/expense/v1/user/dailyExp | {"user":"adityasingh@gmail.com"}
+2025-09-18T15:58:21.718Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"siecond","lastName":"ecwec","emailId":"efkwemfwefj@gmail.com","password":"cwsacwewewe","remember":true}
+2025-09-18T15:58:22.004Z | INFO   | API HIT : [POST] /api/users/v1/login | {"firstName":"siecond","lastName":"ecwec","emailId":"efkwemfwefj@gmail.com","password":"cwsacwewewe","remember":true}
+2025-09-18T15:58:22.347Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"efkwemfwefj@gmail.com"}
+2025-09-18T15:58:22.810Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T15:58:22.815Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2c1df08fbc241ff194b5","emailId":"efkwemfwefj@gmail.com","firstName":"siecond","lastName":"ecwec","accessToken":"eyJhbGciOiJIUzI1NiJ9.ZWZrd2VtZndlZmpAZ21haWwuY29t.x9OV7iIxrToBP6SkKuoqmzmsS0wtE1iXCz9O13KwR_A"}
+2025-09-18T15:58:24.505Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2c1df08fbc241ff194b5","emailId":"efkwemfwefj@gmail.com","firstName":"siecond","lastName":"ecwec","accessToken":"eyJhbGciOiJIUzI1NiJ9.ZWZrd2VtZndlZmpAZ21haWwuY29t.x9OV7iIxrToBP6SkKuoqmzmsS0wtE1iXCz9O13KwR_A"}
+2025-09-18T15:58:25.906Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2025-09-18T16:01:39.615Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"efkwemfwefj@gmail.com"}
+2025-09-18T16:01:39.739Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:01:39.745Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2c1df08fbc241ff194b5","emailId":"efkwemfwefj@gmail.com","firstName":"siecond","lastName":"ecwec","accessToken":"eyJhbGciOiJIUzI1NiJ9.ZWZrd2VtZndlZmpAZ21haWwuY29t.x9OV7iIxrToBP6SkKuoqmzmsS0wtE1iXCz9O13KwR_A"}
+2025-09-18T16:02:37.627Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"Adnssa","lastName":"cscwecwe","emailId":"cscwecwecwe@gmail.com","password":"0987654321","remember":true}
+2025-09-18T16:02:38.045Z | INFO   | API HIT : [POST] /api/users/v1/login | {"firstName":"Adnssa","lastName":"cscwecwe","emailId":"cscwecwecwe@gmail.com","password":"0987654321","remember":true}
+2025-09-18T16:02:38.369Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"cscwecwecwe@gmail.com"}
+2025-09-18T16:02:38.557Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:02:38.560Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2d1df08fbc241ff194c2","emailId":"cscwecwecwe@gmail.com","firstName":"Adnssa","lastName":"cscwecwe","accessToken":"eyJhbGciOiJIUzI1NiJ9.Y3Njd2Vjd2Vjd2VAZ21haWwuY29t.WV17krB0pg-37W6n2itUz6mHqBX75jynbXRdiMB7v_s"}
+2025-09-18T16:04:01.636Z | INFO   | API HIT : [POST] /api/expense/v1/user | {"user":"cscwecwecwe@gmail.com"}
+2025-09-18T16:04:01.790Z | ERROR  | URL : /api/expense/v1/user | staus : 400 | message: No expense present for the user
+2025-09-18T16:04:01.795Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2d1df08fbc241ff194c2","emailId":"cscwecwecwe@gmail.com","firstName":"Adnssa","lastName":"cscwecwe","accessToken":"eyJhbGciOiJIUzI1NiJ9.Y3Njd2Vjd2Vjd2VAZ21haWwuY29t.WV17krB0pg-37W6n2itUz6mHqBX75jynbXRdiMB7v_s"}
+2025-09-18T16:04:03.173Z | INFO   | API HIT : [GET] /api/users/v1/emailList | {}
+2025-09-18T16:04:03.815Z | INFO   | API HIT : [POST] /api/group/v1/user | {"status":"Success","message":"User Login Success","userId":"68cc2d1df08fbc241ff194c2","emailId":"cscwecwecwe@gmail.com","firstName":"Adnssa","lastName":"cscwecwe","accessToken":"eyJhbGciOiJIUzI1NiJ9.Y3Njd2Vjd2Vjd2VAZ21haWwuY29t.WV17krB0pg-37W6n2itUz6mHqBX75jynbXRdiMB7v_s"}
+2025-09-18T16:04:04.761Z | INFO   | API HIT : [POST] /api/users/v1/view | {"status":"Success","message":"User Login Success","userId":"68cc2d1df08fbc241ff194c2","emailId":"cscwecwecwe@gmail.com","firstName":"Adnssa","lastName":"cscwecwe","accessToken":"eyJhbGciOiJIUzI1NiJ9.Y3Njd2Vjd2Vjd2VAZ21haWwuY29t.WV17krB0pg-37W6n2itUz6mHqBX75jynbXRdiMB7v_s"}
+2025-09-18T16:04:08.320Z | INFO   | API HIT : [DELETE] /api/users/v1/delete | {"_id":"68cc2d1df08fbc241ff194c2","firstName":"Adnssa","lastName":"cscwecwe","emailId":"cscwecwecwe@gmail.com","favGroup":[],"__v":0}
+2025-09-18T16:28:56.115Z | INFO   | API HIT : [POST] /api/users/v1/login | {"emailId":"vndsvdsvsd@gmail.com","password":"acnwnjcwqcwq","remember":true}
+2025-09-18T16:29:26.537Z | ERROR  | URL : /api/users/v1/login | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+ MongooseServerSelectionError: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+    at Model.$wrapCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/model.js:5007:32)
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4794:21
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at model.Query.exec (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4793:10)
+    at Query.then (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/query.js:4876:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-09-18T16:29:33.465Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"Anuj","lastName":"Vishwakarma","emailId":"anujrizz@gmail.com","password":"qwertyuiop","remember":true}
+2025-09-18T16:30:03.468Z | ERROR  | URL : /api/users/v1/register | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+2025-09-18T16:30:35.788Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"Anuj","lastName":"Vishwakarma","emailId":"anujrizz@gmail.com","password":"qwertyuiop","remember":true}
+2025-09-18T16:31:05.790Z | ERROR  | URL : /api/users/v1/register | staus : undefined | message: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+2025-09-18T16:31:51.919Z | INFO   | API HIT : [POST] /api/users/v1/register | {"firstName":"Adi","lastName":"cac","emailId":"efkwemfwefj@gmail.com","password":"adityasingh","remember":true}
+2025-09-18T16:32:18.800Z | INFO   | Server started in PORT | 3001
+2025-09-18T16:32:49.164Z | ERROR  | DB Connection Fail | MongooseServerSelectionError: 405CC1DF01000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:ssl/record/rec_layer_s3.c:911:SSL alert number 80
+
+    at Connection.openUri (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/connection.js:819:32)
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:377:10
+    at /Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:1220:10)
+    at Mongoose.connect (/Users/adityasingh/SplitApp/node_modules/mongoose/lib/index.js:376:20)
+    at Object.<anonymous> (/Users/adityasingh/SplitApp/model/schema.js:4:10)
+    at Module._compile (node:internal/modules/cjs/loader:1734:14)
+    at Object..js (node:internal/modules/cjs/loader:1899:10)
